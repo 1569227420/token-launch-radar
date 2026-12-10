@@ -1,5 +1,8 @@
 # Token Launch Radar — radar-2
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/1569227420/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/1569227420/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-token--radar--01-7C3AED)](https://make.fun/bounty/token-radar-01)
 [![Node 22](https://img.shields.io/badge/Node-22-brightgreen)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -26,7 +29,7 @@ Requires Node.js 22.18 or later, standard library only. The program runs twice i
 - 226 board rows, watchlist covered 40/40, ranks 1–226 with non-increasing implied value (rank 1: Steakhouse Financial, $464,917,576).
 - 216 of 226 rows changed rank vs the starter board; 134 moved ≥10 places.
 - Three screenshots (1440×900): the board, a protocol detail view, a filtered view.
-- `dossier.json` (364,944 bytes) is byte-identical to what `buildDossier` writes from the output.
+- `dossier.json` (367,248 bytes) is byte-identical to what `buildDossier` writes from the output.
 
 ## License
 
